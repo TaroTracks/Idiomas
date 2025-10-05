@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+
+header{
+    background-color: #044464;
+    display: flex;
+    justify-content: space-between;
+}
+
+header ul{
+    display: flex;
+}
+
+header ul li{
+    list-style: none;
+}
+
+header ul li a{
+    display: flex;    
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    font-size: 1cm;
+    font-weight: 100;
+    margin-top: 100px;
+}
+
+#Borde{
+    margin-right: 200px;
+}
+#Borde1{
+    margin-right: 200px;
+}
+#Borde2{
+    margin-right: 200px;
+}
+#Borde3{
+    margin-right: 200px;
+}
+
+body{
+    background-color: white;
+}
+
+#Caja{
+    color: white;
+    box-sizing: border-box; 
+    background-color: #044464;          
+    border-radius: 15px;                /*Bordes redondeados*/
+    padding: 100px;                     
+    margin: 40px auto;                  /*Centrado con margen por que el primero es arriba y abajo y el auto es izquierda y derecha*/
+    width: 80%;
+}
+
+#Caja1 a{
+    text-decoration: none;
+    color: rgb(255, 213, 213);
+}
+
+#Caja2 a{
+    text-decoration: none;
+    color: rgb(255, 213, 213);
+}
+
+#Caja3 a{
+    text-decoration: none;
+    color: rgb(255, 213, 213);
+}
+
+#Caja h1{
+    text-align: center;
+}
+
+#Caja h2{
+    text-align:center;
+}
+
+#Caja1{
+    display: flex;
+}
+
+#ing{
+    color: white;
+    display: flex;
+    justify-content: space-around; 
+    background-color: #044464;
+    box-sizing: border-box;
+    border-radius: 15px;
+    width: 80%;
+    margin-left: 190px;
+    padding: 80px;
+    margin-bottom: 20px;
+}
+
+#Caja2{
+    display: flex;
+}
+
+#fra{
+    color: white;
+    display: flex;
+    justify-content: space-around; 
+    background-color: #044464;
+    box-sizing: border-box;
+    border-radius: 15px;
+    width: 80%;
+    padding: 80px;
+    margin-bottom: 20px;
+    margin-right: 180px;
+
+}
+
+#Caja3{
+    display: flex;
+}
+
+#ale{
+    color: white;
+    display: flex;
+    justify-content: space-around; 
+    background-color: #044464;
+    box-sizing: border-box;
+    border-radius: 15px;
+    width: 80%;
+    margin-left: 190px;
+    padding: 80px;
+    margin-bottom: 20px;
+}
+
+#Interactivo{
+    display: flex;
+}
+
+#Registro{
+    box-sizing: border-box;
+    background-color:rgb(255, 213, 213) ;
+    padding: 50px;
+    border-radius: 15px;
+    width: 45%;
+    margin: 50px;
+
+}
+#Preguntas{
+    box-sizing: border-box;
+    background-color:rgb(255, 213, 213) ;
+    padding: 50px;
+    border-radius: 15px;
+    width: 45%;
+    margin: 50px;
+
+}
+
+footer{
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 15px;
+}
+
+/*Ingles*/
+#cuerpoI img{
+   width: 1905px;
+   height: 1000px;
+}
+#cuerpoI{
+    background-color:white;
+}
+
+#cuerpoI h1{
+    color: white;
+    box-sizing: border-box;
+    width: 80%;
+    text-align: center;
+    margin: 40px;
+    margin-left: 190px;
+    background-color: #044464;
+    border-radius: 15px ;
+    padding: 20px;
+}
+
+#cuerpoI a{
+    text-decoration: none;
+    color: rgb(255, 213, 213);
+}
+
+
